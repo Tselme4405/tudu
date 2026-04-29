@@ -1,0 +1,119 @@
+:root {
+  --bg-start: #f4eadf;
+  --bg-end: #d6e6f2;
+  --panel: rgba(17, 24, 39, 0.92);
+  --panel-border: rgba(255, 255, 255, 0.12);
+  --text-main: #f9fafb;
+  --text-muted: #cbd5e1;
+  --btn: rgba(255, 255, 255, 0.08);
+  --btn-soft: #24415d;
+  --btn-operator: #d97706;
+  --btn-equals: #059669;
+  --shadow: 0 28px 60px rgba(15, 23, 42, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Space Grotesk", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.8), transparent 35%),
+    linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  color: var(--text-main);
+}
+
+.calculator-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.calculator {
+  width: min(100%, 360px);
+  padding: 24px;
+  border-radius: 28px;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.display {
+  padding: 16px 6px 22px;
+  text-align: right;
+}
+
+.history {
+  min-height: 24px;
+  margin: 0 0 10px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.result {
+  margin: 0;
+  font-size: clamp(2.5rem, 8vw, 3.5rem);
+  line-height: 1.1;
+  word-break: break-all;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 18px;
+  padding: 18px 10px;
+  font: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-main);
+  background: var(--btn);
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.btn-soft {
+  background: var(--btn-soft);
+}
+
+.btn-operator {
+  background: var(--btn-operator);
+}
+
+.btn-equals {
+  background: var(--btn-equals);
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+@media (max-width: 420px) {
+  .calculator {
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .btn {
+    padding: 16px 8px;
+    border-radius: 16px;
+  }
+}

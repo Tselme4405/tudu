@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тоо Машин</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator-shell">
+      <section class="calculator">
+        <div class="display">
+          <p class="history" id="history">0</p>
+          <h1 class="result" id="display">0</h1>
+        </div>
+
+        <div class="buttons">
+          <button class="btn btn-soft" data-action="clear">AC</button>
+          <button class="btn btn-soft" data-action="delete">DEL</button>
+          <button class="btn btn-soft" data-value="%">%</button>
+          <button class="btn btn-operator" data-value="/">÷</button>
+
+          <button class="btn" data-value="7">7</button>
+          <button class="btn" data-value="8">8</button>
+          <button class="btn" data-value="9">9</button>
+          <button class="btn btn-operator" data-value="*">×</button>
+
+          <button class="btn" data-value="4">4</button>
+          <button class="btn" data-value="5">5</button>
+          <button class="btn" data-value="6">6</button>
+          <button class="btn btn-operator" data-value="-">−</button>
+
+          <button class="btn" data-value="1">1</button>
+          <button class="btn" data-value="2">2</button>
+          <button class="btn" data-value="3">3</button>
+          <button class="btn btn-operator" data-value="+">+</button>
+
+          <button class="btn btn-zero" data-value="0">0</button>
+          <button class="btn" data-value=".">.</button>
+          <button class="btn btn-equals" data-action="calculate">=</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
